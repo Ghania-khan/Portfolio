@@ -1,0 +1,36 @@
+// EDIT YOUR CONTENT HERE. Text, links and image paths all live in this one file.
+const FORM_ENDPOINT = ""; // Paste your Formspree URL here, e.g. "https://formspree.io/f/xxxxxxx" (see README)
+const C = {
+ roles:["Software Developer","Python Developer","Frontend Developer","Computer Science Student","Tech Enthusiast"],
+ skills:{"Programming":["Python","Java","Object-Oriented Programming","Data Structures and Algorithms"],
+  "Web Development":["HTML5","CSS3","JavaScript","Bootstrap","Responsive Web Design"],
+  "Other Technical Skills":["Microsoft Office","Problem Solving","File Handling","GUI Development","Exception Handling"]},
+ projects:[
+ {t:"Royal Shine Jewellery Website",art:"gold",tech:["HTML","CSS","Bootstrap","JavaScript"],
+  d:"A modern jewellery website designed to showcase jewellery collections through an attractive, elegant, and user-friendly interface.",
+  f:["Responsive design","Attractive product presentation","Modern UI","Interactive website elements","User-friendly navigation"],github:"",demo:""},
+ {t:"PyBuddy – Python Chatbot",art:"py",tech:["Python"],
+  d:"A Python-based chatbot project designed to provide interactive communication and demonstrate chatbot functionality.",
+  f:["Python programming","Logical implementation","Interactive functionality"],github:"",demo:""},
+ {t:"Petvora – Pet Care Management System",art:"pet",tech:["Java","OOP","GUI Development","File Handling","Exception Handling"],
+  d:"A Java-based pet care management system developed using Object-Oriented Programming concepts, applied to a practical management system.",
+  f:["Pet management","Owner management","Doctor management","Appointment management","Pet medical history","Vaccination records","Treatment management","Billing management"],github:"",demo:""},
+ {t:"UniFlowX – Smart Campus Request Management System",art:"uni",tech:["Python","Data Structures and Algorithms"],
+  d:"A smart university request management system designed to organize, prioritize, and manage campus-related complaints and service requests, applying advanced data structures to university management.",
+  f:["Smart request prioritization","Priority queue concepts","FIFO-based request handling","Emergency mode","Request tracking","Dashboard","Performance analysis","File handling","Report generation"],github:"",demo:""}],
+ edu:[{t:"BS Computer Science (2026 Batch)",s:"Jinnah University for Women",n:"Department of Computer Science and Software Engineering"},
+  {t:"Intermediate – Computer Science",s:"Government Degree Girls College Bufferzone",n:""},
+  {t:"Matriculation",s:"Froebel Grammar Academy",n:""}],
+ exp:[{t:"Python Development Internship",s:"Progree – Remote Internship Program",n:"Duration: 1 Month",
+   f:["Python programming tasks","Practical scripting","File automation and organization","CSV-related operations","Project documentation"]},
+  {t:"Frontend Development Internship",s:"Interndom",n:"Internship experience / project",
+   f:["Responsive portfolio development","HTML and CSS","Frontend development","Responsive UI design","Professional website presentation"]}],
+ conf:{name:"3rd International Conference on Cybersecurity and Digital Defence (ICyDD 2026)",uni:"Jinnah University for Women",date:"30–31 October 2026",cat:"Abstract Oral Presentation",
+  title:"Seen vs. Sent: Rendering-Based Detection of Unicode BiDi and Zero-Width Phishing Attacks in Urdu/Arabic Email",
+  authors:["Syeda Shifa Mahjabeen","Fatima Bukhari","Ghania Khan","Meerab Jawed"]},
+ certs:[{t:"freeCodeCamp Certificate",ic:"</>",sh:0,d:"Certificate earned through freeCodeCamp."},
+  {t:"JUW Tequest Competition Certificate",ic:"⚡",sh:0,d:"Certificate from the Tequest competition at Jinnah University for Women."},
+  {t:"Merit Achievement – Class XII",ic:"★",sh:0,d:"Merit achievement from Government Degree Girls College Bufferzone."},
+  {t:"Anees Hussain Shield",ic:"♛",sh:1,d:"Awarded for the highest board examination score among coaching institute students."},
+  {t:"ICyDD 2026 Participation Certificate & Shield",ic:"✓",sh:1,d:"Participation certificate and shield from the 3rd International Conference on Cybersecurity and Digital Defence."}]
+};
